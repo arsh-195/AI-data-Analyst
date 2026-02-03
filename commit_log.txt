@@ -3,3 +3,4 @@ Update: Implement local LLM connection abstraction on 2026-01-21 by Arshbir Sing
 Update: Create initial data visualization boilerplate on 2026-01-24 by Kushal121213
 Update: Add unit tests for LLM prompt processing on 2026-01-27 by Arshbir Singh Malhi
 Update: Implement core matplotlib charting logic on 2026-01-30 by Kushal121213
+Update: Update file loader to securely handle CSV arrays on 2026-02-03 by Arshbir Singh Malhi
