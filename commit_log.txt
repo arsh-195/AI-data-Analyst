@@ -5,3 +5,4 @@ Update: Add unit tests for LLM prompt processing on 2026-01-27 by Arshbir Singh 
 Update: Implement core matplotlib charting logic on 2026-01-30 by Kushal121213
 Update: Update file loader to securely handle CSV arrays on 2026-02-03 by Arshbir Singh Malhi
 Update: Enhance visual metrics components and color maps on 2026-02-06 by Kushal121213
+Update: Integrate LLM parsing chain with the file loader on 2026-02-09 by Arshbir Singh Malhi
