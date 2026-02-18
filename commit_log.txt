@@ -8,3 +8,4 @@ Update: Enhance visual metrics components and color maps on 2026-02-06 by Kushal
 Update: Integrate LLM parsing chain with the file loader on 2026-02-09 by Arshbir Singh Malhi
 Update: Add statistical data analysis modules on 2026-02-12 by Kushal121213
 Update: Refactor prompt engineering models in local_llm on 2026-02-15 by Arshbir Singh Malhi
+Update: Optimize preprocessing speed for large datasets on 2026-02-18 by Kushal121213
