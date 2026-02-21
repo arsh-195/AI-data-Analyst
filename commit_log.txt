@@ -9,3 +9,4 @@ Update: Integrate LLM parsing chain with the file loader on 2026-02-09 by Arshbi
 Update: Add statistical data analysis modules on 2026-02-12 by Kushal121213
 Update: Refactor prompt engineering models in local_llm on 2026-02-15 by Arshbir Singh Malhi
 Update: Optimize preprocessing speed for large datasets on 2026-02-18 by Kushal121213
+Update: Improve error handling in the test scripts on 2026-02-21 by Arshbir Singh Malhi
