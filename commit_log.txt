@@ -11,3 +11,4 @@ Update: Refactor prompt engineering models in local_llm on 2026-02-15 by Arshbir
 Update: Optimize preprocessing speed for large datasets on 2026-02-18 by Kushal121213
 Update: Improve error handling in the test scripts on 2026-02-21 by Arshbir Singh Malhi
 Update: Add seaborn dependencies and heatmaps on 2026-02-25 by Kushal121213
+Update: Fine-tune LLM extraction for data summaries on 2026-02-28 by Arshbir Singh Malhi
