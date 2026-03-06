@@ -13,3 +13,4 @@ Update: Improve error handling in the test scripts on 2026-02-21 by Arshbir Sing
 Update: Add seaborn dependencies and heatmaps on 2026-02-25 by Kushal121213
 Update: Fine-tune LLM extraction for data summaries on 2026-02-28 by Arshbir Singh Malhi
 Update: Standardize chart layout sizes and resolution on 2026-03-03 by Kushal121213
+Update: Finalize core AI abstraction interfaces on 2026-03-06 by Arshbir Singh Malhi
